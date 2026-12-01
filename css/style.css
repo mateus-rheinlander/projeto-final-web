@@ -10,49 +10,473 @@
 
 /* ETAPA 5 · Tópico 16: reset inicial
    seletor universal * → margin 0, padding 0, box-sizing border-box */
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 /* ETAPA 5 · Tópicos 17 e 20: body
    font-family, font-size 18px, line-height, color, background-color */
-
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #1B2A4A;
+    background-color: #ffffff;
+}
 
 /* ETAPA 5 · Tópico 19: seletores de tag (h2, h3, p, a) */
+h1, h2, h3 {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #1B2A4A;
+}
 
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #0F8B8D;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #F2A541;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
 
 /* ETAPA 5 · .container
    max-width 1100px, margin 0 auto, padding 0 24px */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
 
+/* ETAPA 6 · Tópico 18: cabeçalho com Flexbox */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e9ef;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
-/* ETAPA 6 · Tópico 18: cabeçalho com Flexbox
-   .cabecalho, .cabecalho-conteudo (display flex, space-between),
-   .marca, .menu ul (flex, gap, list-style none), .menu a, .menu a:hover */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #1B2A4A;
+}
 
+.logo img {
+    width: 40px;
+    height: 40px;
+}
 
-/* ETAPA 6 · Tópico 17: hero
-   .hero (background linear-gradient), .hero-conteudo (flex),
-   .hero-texto (flex: 1), .hero h1, .destaque, .hero-imagem */
+.logo:hover {
+    color: #0F8B8D;
+}
 
+.menu ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.menu a {
+    font-weight: 500;
+    color: #1B2A4A;
+    font-size: 0.95rem;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #0F8B8D;
+}
+
+.menu a.ativo {
+    font-weight: 600;
+    border-bottom: 2px solid #0F8B8D;
+    padding-bottom: 2px;
+}
+
+/* ETAPA 6 · Tópico 17: hero */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 24px;
+    background: linear-gradient(135deg, #1B2A4A 0%, #0F8B8D 100%);
+    color: #ffffff;
+    border-radius: 0 0 24px 24px;
+}
+
+.hero-conteudo {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+}
+
+.hero strong {
+    color: #F2A541;
+}
+
+.hero em {
+    font-style: italic;
+    color: #ffffff;
+}
+
+.hero img {
+    flex: 1;
+    max-width: 420px;
+    border-radius: 12px;
+}
 
 /* ETAPA 6 · .botao e .botao:hover */
+.botao {
+    display: inline-block;
+    background-color: #F2A541;
+    color: #1B2A4A;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 14px 28px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
 
+.botao:hover {
+    background-color: #e09430;
+    color: #1B2A4A;
+    transform: translateY(-2px);
+}
 
-/* ETAPA 7 · seções: .secao (padding), .secao-clara (background) */
+.botao-secundario {
+    background-color: transparent;
+    color: #1B2A4A;
+    border: 2px solid #1B2A4A;
+}
 
+.botao-secundario:hover {
+    background-color: #1B2A4A;
+    color: #ffffff;
+}
 
-/* ETAPA 7 · Tópico 18: .cards (flex + gap) e .card (flex: 1, borda, sombra) */
+/* ETAPA 7 · seções */
+.secao {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 24px;
+}
 
+.secao-clara {
+    background-color: #F4F7FA;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+}
 
-/* ETAPA 7 · Tópico 12: .tabela (border-collapse), th, td, thead, tfoot */
+.secao-clara > h2,
+.secao-clara > .cards,
+.secao-clara > .formulario {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
 
+.secao ol {
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+}
 
-/* ETAPA 7 · Tópico 14: fieldset, legend, label, input, select, textarea */
+.secao ol li {
+    margin-bottom: 0.6rem;
+}
 
+/* ETAPA 7 · Tópico 18: .cards e .card */
+.cards {
+    display: flex;
+    gap: 28px;
+    margin-top: 2rem;
+}
+
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #e5e9ef;
+    border-radius: 12px;
+    padding: 28px 24px;
+    box-shadow: 0 4px 16px rgba(27, 42, 74, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(27, 42, 74, 0.1);
+}
+
+.card img {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 1rem;
+}
+
+.card ul {
+    list-style: none;
+    margin-top: 0.75rem;
+}
+
+.card ul li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.card ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #0F8B8D;
+    font-weight: 700;
+}
+
+/* ETAPA 7 · Tópico 12: .tabela */
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(27, 42, 74, 0.06);
+}
+
+.tabela th,
+.tabela td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e5e9ef;
+}
+
+.tabela thead {
+    background-color: #1B2A4A;
+    color: #ffffff;
+}
+
+.tabela thead th {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.tabela tbody tr:hover {
+    background-color: #F4F7FA;
+}
+
+.tabela tfoot td {
+    background-color: #F4F7FA;
+    font-size: 0.9rem;
+    color: #555;
+    text-align: center;
+    border-bottom: none;
+}
+
+/* ETAPA 7 · Tópico 14: formulário */
+.formulario {
+    margin-top: 1.5rem;
+}
+
+fieldset {
+    border: 1px solid #d0d7e2;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background-color: #ffffff;
+}
+
+legend {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #1B2A4A;
+    padding: 0 10px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+label,
+.label-grupo {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #1B2A4A;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 1px solid #c5ced9;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1B2A4A;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0F8B8D;
+    box-shadow: 0 0 0 3px rgba(15, 139, 141, 0.15);
+}
+
+.radios {
+    display: flex;
+    gap: 24px;
+    margin-top: 6px;
+}
+
+.radios label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.botoes-form {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+}
 
 /* ETAPA 7 · .rodape */
+.rodape {
+    background-color: #1B2A4A;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    padding: 36px 24px;
+    margin-top: 0;
+}
 
+.rodape p {
+    margin-bottom: 0.5rem;
+}
 
-/* ETAPA 7 · Tópico 21: responsividade
-   @media (max-width: 768px) {
-       colocar flex-direction: column em
-       .cabecalho-conteudo, .hero-conteudo e .cards
-   } */
+.rodape a {
+    color: #F2A541;
+    margin: 0 6px;
+}
+
+.rodape a:hover {
+    color: #ffffff;
+}
+
+/* ETAPA 7 · Tópico 21: responsividade */
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px;
+    }
+
+    .menu ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 48px 20px;
+        gap: 32px;
+    }
+
+    .hero h1 {
+        font-size: 1.85rem;
+    }
+
+    .hero img {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .secao {
+        padding: 48px 20px;
+    }
+
+    .botoes-form {
+        flex-direction: column;
+    }
+
+    .botao {
+        width: 100%;
+        text-align: center;
+    }
+
+    .tabela {
+        font-size: 0.9rem;
+    }
+
+    .tabela th,
+    .tabela td {
+        padding: 10px 12px;
+    }
+}

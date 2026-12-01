@@ -1,34 +1,91 @@
-// =========================================================
-// JavaScript da landing page (tópicos 22 a 25)
-// Veja o resultado em: F12 > aba Console
-// =========================================================
+/* =========================================================
+   JavaScript da landing page (tópico 22)
+   ========================================================= */
 
-// ETAPA 8 · Tópico 22
-// Escreva um console.log dizendo que o JS está funcionando.
+// Aguarda o carregamento completo do DOM
+document.addEventListener("DOMContentLoaded", function () {
 
+    // -----------------------------------------------------
+    // 1. Rolagem suave para links âncora do menu
+    // -----------------------------------------------------
+    const linksInternos = document.querySelectorAll('a[href^="#"]');
 
-// ETAPA 8 · Tópico 23: variáveis e tipos
-// Crie: const nomeEmpresa (string), let anoFundacao e let anoAtual (number),
-// let orcamentoGratis (boolean). Mostre no Console o typeof de uma delas.
+    linksInternos.forEach(function (link) {
+        link.addEventListener("click", function (evento) {
+            const href = this.getAttribute("href");
 
+            // Ignora links que são só "#"
+            if (href === "#") return;
 
-// ETAPA 8 · Tópico 24: operadores
-// 1) Calcule os anos de mercado (anoAtual - anoFundacao) e mostre.
-// 2) Calcule o preço de um serviço com 10% de desconto no Pix.
-// 3) Crie ganhaBrinde = valorServico >= 100 || clienteVip  e mostre.
+            const destino = document.querySelector(href);
 
+            if (destino) {
+                evento.preventDefault();
+                destino.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+        });
+    });
 
-// ETAPA 8 · Tópico 25: if / else if / else
-// let hora = new Date().getHours();   // hora do relógio (0 a 23)
-// Monte a saudação: antes de 12 "Bom dia", antes de 18 "Boa tarde",
-// senão "Boa noite". Depois, use && para dizer se a loja está
-// ABERTA (das 9h às 18h) ou fechada.
+    // -----------------------------------------------------
+    // 2. Feedback visual no envio do formulário
+    // -----------------------------------------------------
+    const formulario = document.querySelector(".formulario");
 
+    if (formulario) {
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault(); // impede o envio real (ainda não temos backend)
 
-// ETAPA 8 · Tópico 25: switch
-// let diaSemana = new Date().getDay();  // 0 = domingo ... 6 = sábado
-// Crie uma promoção diferente para pelo menos 3 dias (case + break)
-// e um default. Mostre no Console.
+            // Pega os valores principais
+            let nome = document.getElementById("nome").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const servico = document.getElementById("servico").value;
 
+            // Remove números do nome
+            nome = nome.replace(/[0-9]/g, "").trim();
 
-// Por último: UM alert com a saudação, o nome da empresa e a promoção.
+            // Validação simples
+            if (!nome || !email || !servico) {
+                alert("Por favor, preencha os campos obrigatórios: Nome, E-mail e Tipo de serviço.");
+                return;
+            }
+
+            // Mensagem de sucesso
+            alert("Obrigado, " + nome + "! Sua mensagem foi enviada com sucesso.\nEntraremos em contato em breve pelo e-mail: " + email);
+
+            // Limpa o formulário após o envio
+            formulario.reset();
+        });
+    }
+
+    // -----------------------------------------------------
+    // 3. Destacar o item do menu quando a seção está visível
+    // -----------------------------------------------------
+    const secoes = document.querySelectorAll("section[id]");
+    const itensMenu = document.querySelectorAll(".menu a");
+
+    function destacarMenu() {
+        let posicaoAtual = window.scrollY + 120; // offset do header sticky
+
+        secoes.forEach(function (secao) {
+            const topo = secao.offsetTop;
+            const altura = secao.offsetHeight;
+            const id = secao.getAttribute("id");
+
+            if (posicaoAtual >= topo && posicaoAtual < topo + altura) {
+                itensMenu.forEach(function (item) {
+                    item.classList.remove("ativo");
+                    if (item.getAttribute("href") === "#" + id) {
+                        item.classList.add("ativo");
+                    }
+                });
+            }
+        });
+    }
+
+    window.addEventListener("scroll", destacarMenu);
+    destacarMenu(); // executa uma vez ao carregar
+
+});

@@ -4,8 +4,7 @@
      ===================================================== -->
 
 <!-- ETAPA 1 · Tópico 6: escreva o Doctype na linha abaixo -->
-
-
+<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
@@ -14,79 +13,209 @@
          2) meta viewport (para o celular - tópico 21)
          3) meta description com uma frase sobre o seu negócio
          4) title: "NomeDoNegócio | o que ele faz"            -->
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus Web: criamos sites modernos, rápidos e que convertem visitantes em clientes. Desenvolvimento web profissional para o seu negócio.">
+    <title>Nexus Web | Sites que Convertem</title>
 
     <!-- ETAPA 6 · Tópico 20: link do Google Fonts (cole aqui) -->
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 
     <!-- ETAPA 5 · Tópico 15: ligue o CSS externo css/style.css -->
-
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- ETAPA 2 · CABEÇALHO (tópicos 10 e 11)
-         <header id="topo" class="cabecalho">
-           - um link para #topo com o logo (img/logo.svg + alt) e o nome
-           - um <nav class="menu"> com uma <ul> de 4 links âncora:
-             #sobre  #servicos  #precos  #contato
-    -->
-
+    <!-- ETAPA 2 · CABEÇALHO (tópicos 10 e 11) -->
+    <header id="topo" class="cabecalho">
+        <a href="#topo" class="logo">
+            <img src="img/logo.svg" alt="Logo da Nexus Web">
+            <span>Nexus Web</span>
+        </a>
+        <nav class="menu">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#precos">Preços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
 
-        <!-- ETAPA 2 · HERO (tópicos 8, 9 e 11)
-             <section class="hero">
-               - UM único <h1> com a frase principal do negócio
-               - um <p> usando <strong> e <em>
-               - um link com class="botao" apontando para #contato
-               - a imagem img/hero.svg com alt
-        -->
+        <!-- ETAPA 2 · HERO (tópicos 8, 9 e 11) -->
+        <section class="hero">
+            <div class="hero-conteudo">
+                <h1>Sites modernos que transformam visitantes em clientes</h1>
+                <p>Na <strong>Nexus Web</strong> criamos experiências digitais <em>rápidas, bonitas e estratégicas</em> para o seu negócio crescer online.</p>
+                <a href="#contato" class="botao">Quero um orçamento</a>
+            </div>
+            <img src="img/hero.svg" alt="Ilustração de desenvolvimento web e design de interfaces">
+        </section>
 
+        <!-- ETAPA 2 · SOBRE (tópico 9) -->
+        <section id="sobre" class="secao">
+            <h2>Sobre a Nexus Web</h2>
+            <p>Somos uma agência especializada em desenvolvimento web. Unimos design, performance e estratégia para entregar sites que realmente geram resultados.</p>
+            <h3>Como funciona o nosso atendimento</h3>
+            <ol>
+                <li>Conversa inicial para entender o seu negócio e objetivos</li>
+                <li>Proposta personalizada com prazo e investimento</li>
+                <li>Desenvolvimento com acompanhamento semanal</li>
+                <li>Entrega, treinamento e suporte pós-lançamento</li>
+            </ol>
+        </section>
 
-        <!-- ETAPA 2 · SOBRE (tópico 9)
-             <section id="sobre" class="secao">
-               - <h2>, um <p> e um <h3>
-               - uma lista ORDENADA (<ol>) com 4 passos do atendimento
-        -->
+        <!-- ETAPA 3 · SERVIÇOS (tópicos 9 e 11) -->
+        <section id="servicos" class="secao secao-clara">
+            <h2>Nossos Serviços</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="img/icone-site.svg" alt="Ícone de criação de sites">
+                    <h3>Sites Institucionais</h3>
+                    <ul>
+                        <li>Design responsivo e moderno</li>
+                        <li>Otimização para SEO</li>
+                        <li>Formulários e integrações</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <img src="img/icone-loja.svg" alt="Ícone de loja virtual">
+                    <h3>Lojas Virtuais</h3>
+                    <ul>
+                        <li>Catálogo de produtos</li>
+                        <li>Pagamentos online</li>
+                        <li>Painel administrativo</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <img src="img/icone-sistema.svg" alt="Ícone de sistemas web">
+                    <h3>Sistemas Web</h3>
+                    <ul>
+                        <li>Área logada para clientes</li>
+                        <li>Dashboards e relatórios</li>
+                        <li>API e integrações</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
 
+        <!-- ETAPA 3 · PREÇOS (tópico 12) -->
+        <section id="precos" class="secao">
+            <h2>Tabela de Preços</h2>
+            <table class="tabela">
+                <thead>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Prazo</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Landing Page</td>
+                        <td>7 a 10 dias</td>
+                        <td>R$ 1.200</td>
+                    </tr>
+                    <tr>
+                        <td>Site Institucional</td>
+                        <td>15 a 20 dias</td>
+                        <td>R$ 2.800</td>
+                    </tr>
+                    <tr>
+                        <td>Loja Virtual</td>
+                        <td>25 a 35 dias</td>
+                        <td>R$ 4.900</td>
+                    </tr>
+                    <tr>
+                        <td>Sistema Web Personalizado</td>
+                        <td>a partir de 40 dias</td>
+                        <td>sob consulta</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Valores sujeitos a alteração conforme complexidade do projeto. Entre em contato para um orçamento preciso.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
 
-        <!-- ETAPA 3 · SERVIÇOS (tópicos 9 e 11)
-             <section id="servicos" class="secao secao-clara">
-               - <h2>
-               - uma <div class="cards"> com 3 <article class="card">
-                 cada card: ícone (img), <h3> e uma <ul> com 3 itens
-        -->
+        <!-- ETAPA 4 · CONTATO (tópico 14) -->
+        <section id="contato" class="secao secao-clara">
+            <h2>Fale Conosco</h2>
+            <form class="formulario" action="#" method="post">
+                <fieldset>
+                    <legend>Dados pessoais</legend>
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="senha">Senha (para área do cliente)</label>
+                        <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+                    </div>
+                </fieldset>
 
+                <fieldset>
+                    <legend>Sobre o projeto</legend>
+                    <div class="campo">
+                        <label for="servico">Tipo de serviço</label>
+                        <select id="servico" name="servico" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="landing">Landing Page</option>
+                            <option value="institucional">Site Institucional</option>
+                            <option value="loja">Loja Virtual</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <span class="label-grupo">Prazo desejado</span>
+                        <div class="radios">
+                            <label for="prazo-rapido">
+                                <input type="radio" id="prazo-rapido" name="prazo" value="rapido">
+                                Até 15 dias
+                            </label>
+                            <label for="prazo-normal">
+                                <input type="radio" id="prazo-normal" name="prazo" value="normal" checked>
+                                20 a 40 dias
+                            </label>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="mensagem">Conte um pouco sobre o seu projeto</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva suas ideias, referências e objetivos..."></textarea>
+                    </div>
+                </fieldset>
 
-        <!-- ETAPA 3 · PREÇOS (tópico 12)
-             <section id="precos" class="secao">
-               - <h2> e uma <table class="tabela">
-               - <thead> com 3 colunas: Serviço | Prazo | Preço
-               - <tbody> com pelo menos 4 linhas
-               - <tfoot> com UMA célula usando colspan="3"
-        -->
-
-
-        <!-- ETAPA 4 · CONTATO (tópico 14)
-             <section id="contato" class="secao secao-clara">
-               - <form class="formulario"> com DOIS <fieldset> + <legend>
-               - fieldset 1: nome (text), e-mail (email), senha (password)
-               - fieldset 2: <select> com 3 opções, 2 radios, <textarea>
-               - todo campo com <label for="..."> ligado ao id
-               - botões submit e reset
-        -->
+                <div class="botoes-form">
+                    <button type="submit" class="botao">Enviar mensagem</button>
+                    <button type="reset" class="botao botao-secundario">Limpar formulário</button>
+                </div>
+            </form>
+        </section>
 
     </main>
 
-    <!-- ETAPA 4 · RODAPÉ (tópico 10)
-         <footer class="rodape">: ano, SEU NOME, link mailto:,
-         link para o seu GitHub (target="_blank") e link #topo
-    -->
-
+    <!-- ETAPA 4 · RODAPÉ (tópico 10) -->
+    <footer class="rodape">
+        <p>&copy; 2026 Nexus Web · Desenvolvido por Mateus Rheinlander</p>
+        <p>
+            <a href="mailto:mateus@nexusweb.dev">mateus@nexusweb.dev</a> ·
+            <a href="https://github.com/mateusrheinlander" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+            <a href="#topo">Voltar ao topo</a>
+        </p>
+    </footer>
 
     <!-- ETAPA 8 · Tópico 22: ligue o js/script.js aqui (final do body) -->
-
+    <script src="js/script.js"></script>
 </body>
 
 </html>

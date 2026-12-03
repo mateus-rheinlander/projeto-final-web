@@ -1,37 +1,33 @@
 /* =========================================================
-   CSS EXTERNO da landing page (tópico 15)
-   Preencha cada bloco na ordem do roteiro.
-   Paleta sugerida:
-     azul-marinho  #1B2A4A
-     verde-azulado #0F8B8D
-     âmbar         #F2A541
-     cinza claro   #F4F7FA
+   CSS EXTERNO da landing page
+   Paleta:
+     preto     #1A1A1A  → fundo principal
+     off-white #F7F4F0  → textos e cards
+     bordo     #6B1E2A  → destaques e botões
    ========================================================= */
 
-/* ETAPA 5 · Tópico 16: reset inicial
-   seletor universal * → margin 0, padding 0, box-sizing border-box */
+/* ETAPA 5 · Tópico 16: reset inicial */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ETAPA 5 · Tópicos 17 e 20: body
-   font-family, font-size 18px, line-height, color, background-color */
+/* ETAPA 5 · Tópicos 17 e 20: body */
 body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     font-size: 18px;
     line-height: 1.6;
-    color: #1B2A4A;
-    background-color: #ffffff;
+    color: #F7F4F0;
+    background-color: #1A1A1A;
 }
 
-/* ETAPA 5 · Tópico 19: seletores de tag (h2, h3, p, a) */
+/* ETAPA 5 · Tópico 19: seletores de tag */
 h1, h2, h3 {
     font-family: 'Poppins', 'Inter', sans-serif;
     font-weight: 700;
     line-height: 1.25;
-    color: #1B2A4A;
+    color: #F7F4F0;
 }
 
 h2 {
@@ -49,13 +45,13 @@ p {
 }
 
 a {
-    color: #0F8B8D;
+    color: #c47a87;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 a:hover {
-    color: #F2A541;
+    color: #F7F4F0;
 }
 
 img {
@@ -64,8 +60,7 @@ img {
     display: block;
 }
 
-/* ETAPA 5 · .container
-   max-width 1100px, margin 0 auto, padding 0 24px */
+/* ETAPA 5 · .container */
 .container {
     max-width: 1100px;
     margin: 0 auto;
@@ -80,8 +75,8 @@ img {
     max-width: 1100px;
     margin: 0 auto;
     padding: 20px 24px;
-    background-color: #ffffff;
-    border-bottom: 1px solid #e5e9ef;
+    background-color: #1A1A1A;
+    border-bottom: 1px solid #333;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -94,7 +89,7 @@ img {
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
     font-size: 1.25rem;
-    color: #1B2A4A;
+    color: #F7F4F0;
 }
 
 .logo img {
@@ -103,7 +98,7 @@ img {
 }
 
 .logo:hover {
-    color: #0F8B8D;
+    color: #c47a87;
 }
 
 .menu ul {
@@ -114,18 +109,18 @@ img {
 
 .menu a {
     font-weight: 500;
-    color: #1B2A4A;
+    color: #F7F4F0;
     font-size: 0.95rem;
 }
 
 .menu a:hover,
 .menu a.ativo {
-    color: #0F8B8D;
+    color: #c47a87;
 }
 
 .menu a.ativo {
     font-weight: 600;
-    border-bottom: 2px solid #0F8B8D;
+    border-bottom: 2px solid #6B1E2A;
     padding-bottom: 2px;
 }
 
@@ -137,8 +132,8 @@ img {
     max-width: 1100px;
     margin: 0 auto;
     padding: 64px 24px;
-    background: linear-gradient(135deg, #1B2A4A 0%, #0F8B8D 100%);
-    color: #ffffff;
+    background: linear-gradient(135deg, #111111 0%, #6B1E2A 100%);
+    color: #F7F4F0;
     border-radius: 0 0 24px 24px;
 }
 
@@ -148,23 +143,23 @@ img {
 
 .hero h1 {
     font-size: 2.5rem;
-    color: #ffffff;
+    color: #F7F4F0;
     margin-bottom: 1.25rem;
 }
 
 .hero p {
     font-size: 1.15rem;
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba(247, 244, 240, 0.9);
     margin-bottom: 2rem;
 }
 
 .hero strong {
-    color: #F2A541;
+    color: #F7F4F0;
 }
 
 .hero em {
     font-style: italic;
-    color: #ffffff;
+    color: #F7F4F0;
 }
 
 .hero img {
@@ -176,8 +171,8 @@ img {
 /* ETAPA 6 · .botao e .botao:hover */
 .botao {
     display: inline-block;
-    background-color: #F2A541;
-    color: #1B2A4A;
+    background-color: #6B1E2A;
+    color: #F7F4F0;
     font-weight: 600;
     font-size: 1rem;
     padding: 14px 28px;
@@ -188,20 +183,20 @@ img {
 }
 
 .botao:hover {
-    background-color: #e09430;
-    color: #1B2A4A;
+    background-color: #551822;
+    color: #F7F4F0;
     transform: translateY(-2px);
 }
 
 .botao-secundario {
     background-color: transparent;
-    color: #1B2A4A;
-    border: 2px solid #1B2A4A;
+    color: #F7F4F0;
+    border: 2px solid #F7F4F0;
 }
 
 .botao-secundario:hover {
-    background-color: #1B2A4A;
-    color: #ffffff;
+    background-color: #F7F4F0;
+    color: #1A1A1A;
 }
 
 /* ETAPA 7 · seções */
@@ -212,7 +207,7 @@ img {
 }
 
 .secao-clara {
-    background-color: #F4F7FA;
+    background-color: #222222;
     max-width: 100%;
     padding-left: 0;
     padding-right: 0;
@@ -246,23 +241,29 @@ img {
 
 .card {
     flex: 1;
-    background-color: #ffffff;
-    border: 1px solid #e5e9ef;
+    background-color: #F7F4F0;
+    color: #1A1A1A;
+    border: 1px solid #e0d9d0;
     border-radius: 12px;
     padding: 28px 24px;
-    box-shadow: 0 4px 16px rgba(27, 42, 74, 0.06);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card h3 {
+    color: #1A1A1A;
 }
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 24px rgba(27, 42, 74, 0.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }
 
-.card img {
-    width: 56px;
-    height: 56px;
+.card .icone {
+    display: block;
+    font-size: 2.8rem;
     margin-bottom: 1rem;
+    line-height: 1;
 }
 
 .card ul {
@@ -275,13 +276,14 @@ img {
     padding-left: 1.25rem;
     margin-bottom: 0.5rem;
     font-size: 0.95rem;
+    color: #1A1A1A;
 }
 
 .card ul li::before {
     content: "✓";
     position: absolute;
     left: 0;
-    color: #0F8B8D;
+    color: #6B1E2A;
     font-weight: 700;
 }
 
@@ -290,22 +292,23 @@ img {
     width: 100%;
     border-collapse: collapse;
     margin-top: 1.5rem;
-    background-color: #ffffff;
+    background-color: #222222;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 2px 12px rgba(27, 42, 74, 0.06);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
 }
 
 .tabela th,
 .tabela td {
     padding: 14px 18px;
     text-align: left;
-    border-bottom: 1px solid #e5e9ef;
+    border-bottom: 1px solid #333;
+    color: #F7F4F0;
 }
 
 .tabela thead {
-    background-color: #1B2A4A;
-    color: #ffffff;
+    background-color: #6B1E2A;
+    color: #F7F4F0;
 }
 
 .tabela thead th {
@@ -314,13 +317,13 @@ img {
 }
 
 .tabela tbody tr:hover {
-    background-color: #F4F7FA;
+    background-color: #2a2a2a;
 }
 
 .tabela tfoot td {
-    background-color: #F4F7FA;
+    background-color: #222222;
     font-size: 0.9rem;
-    color: #555;
+    color: #aaa;
     text-align: center;
     border-bottom: none;
 }
@@ -331,18 +334,18 @@ img {
 }
 
 fieldset {
-    border: 1px solid #d0d7e2;
+    border: 1px solid #444;
     border-radius: 10px;
     padding: 24px;
     margin-bottom: 24px;
-    background-color: #ffffff;
+    background-color: #222222;
 }
 
 legend {
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
     font-size: 1.1rem;
-    color: #1B2A4A;
+    color: #F7F4F0;
     padding: 0 10px;
 }
 
@@ -355,7 +358,7 @@ label,
     display: block;
     font-weight: 500;
     margin-bottom: 6px;
-    color: #1B2A4A;
+    color: #F7F4F0;
 }
 
 input[type="text"],
@@ -367,10 +370,10 @@ textarea {
     padding: 12px 14px;
     font-size: 1rem;
     font-family: inherit;
-    border: 1px solid #c5ced9;
+    border: 1px solid #444;
     border-radius: 8px;
-    background-color: #ffffff;
-    color: #1B2A4A;
+    background-color: #1A1A1A;
+    color: #F7F4F0;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -378,8 +381,8 @@ input:focus,
 select:focus,
 textarea:focus {
     outline: none;
-    border-color: #0F8B8D;
-    box-shadow: 0 0 0 3px rgba(15, 139, 141, 0.15);
+    border-color: #6B1E2A;
+    box-shadow: 0 0 0 3px rgba(107, 30, 42, 0.3);
 }
 
 .radios {
@@ -394,6 +397,7 @@ textarea:focus {
     gap: 8px;
     font-weight: 400;
     cursor: pointer;
+    color: #F7F4F0;
 }
 
 .botoes-form {
@@ -404,8 +408,8 @@ textarea:focus {
 
 /* ETAPA 7 · .rodape */
 .rodape {
-    background-color: #1B2A4A;
-    color: rgba(255, 255, 255, 0.85);
+    background-color: #111111;
+    color: rgba(247, 244, 240, 0.85);
     text-align: center;
     padding: 36px 24px;
     margin-top: 0;
@@ -416,12 +420,12 @@ textarea:focus {
 }
 
 .rodape a {
-    color: #F2A541;
+    color: #c47a87;
     margin: 0 6px;
 }
 
 .rodape a:hover {
-    color: #ffffff;
+    color: #F7F4F0;
 }
 
 /* ETAPA 7 · Tópico 21: responsividade */
